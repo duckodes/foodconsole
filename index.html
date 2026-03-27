@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>後台管理</title>
+    <link rel="stylesheet" href="./res/css/style.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <span class="hamburger" id="hamburger">☰</span>
+        <span>後台管理</span>
+    </div>
+
+    <div class="layout">
+        <!-- 側邊欄 -->
+        <div class="sidebar" id="sidebar">
+            <h2>選單</h2>
+            <div class="topic">
+                <a href="#" data-target="specialTable">主廚精選</a>
+                <a href="#" data-target="reserveTable">預約管理</a>
+            </div>
+            <div class="logout">登出</div>
+        </div>
+
+        <!-- 主內容 -->
+        <div class="content">
+            <div class="content-top">
+                <h1 class="content-top-title">預約管理</h1>
+                <button class="add-btn" id="addRow">＋ 新增</button>
+            </div>
+            <div class="table-container">
+                <table id="specialTable">
+                    <thead>
+                        <tr>
+                            <th>名稱</th>
+                            <th>類別</th>
+                            <th>價格</th>
+                            <th>描述</th>
+                            <th>圖片</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+                <table id="reserveTable">
+                    <thead>
+                        <tr>
+                            <th>姓名</th>
+                            <th>電話</th>
+                            <th>Email</th>
+                            <th>日期</th>
+                            <th>時間</th>
+                            <th>人數</th>
+                            <th>備註</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- 遮罩 -->
+    <div class="overlay" id="overlay"></div>
+
+    <script type="module" src="./res/module/script.js"></script>
+    <script type="module" src="./res/module/main.js"></script>
+</body>
+
+</html>
