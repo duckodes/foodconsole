@@ -6,7 +6,7 @@ import fetcher from "./fetcher.js";
 import { renderTable } from "./script.js";
 
 const main = (async () => {
-    const firebaseConfig = await fetcher.load('../res/config/firebaseConfig.json');
+    const firebaseConfig = await fetcher.load('./res/config/firebaseConfig.json');
     const app = initializeApp(firebaseConfig);
     const auth = getAuth(app);
     const database = getDatabase(app);
